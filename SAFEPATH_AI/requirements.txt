@@ -1,6 +1,0 @@
-langchain-core>=0.3.80
-langchain-google-genai>=4.0.0
-pydantic>=2.8
-python-dotenv>=1.0
-streamlit>=1.40
-pytest>=8.0
